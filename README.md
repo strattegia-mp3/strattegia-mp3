@@ -148,21 +148,21 @@ export default me;
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                64 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.03 % 
-🌆 Daytime                554 commits         ███████████░░░░░░░░░░░░░░   43.55 % 
-🌃 Evening                299 commits         ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
-🌙 Night                  355 commits         ███████░░░░░░░░░░░░░░░░░░   27.91 % 
+🌞 Morning                64 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
+🌆 Daytime                578 commits         ███████████░░░░░░░░░░░░░░   44.33 % 
+🌃 Evening                299 commits         ██████░░░░░░░░░░░░░░░░░░░   22.93 % 
+🌙 Night                  363 commits         ███████░░░░░░░░░░░░░░░░░░   27.84 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   93 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.31 % 
-Tuesday                  103 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.10 % 
-Wednesday                482 commits         █████████░░░░░░░░░░░░░░░░   37.89 % 
-Thursday                 147 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
-Friday                   237 commits         █████░░░░░░░░░░░░░░░░░░░░   18.63 % 
-Saturday                 116 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
-Sunday                   94 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
+Monday                   93 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
+Tuesday                  103 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
+Wednesday                506 commits         ██████████░░░░░░░░░░░░░░░   38.80 % 
+Thursday                 147 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+Friday                   245 commits         █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
+Saturday                 116 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+Sunday                   94 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.21 % 
 ```
 
 
@@ -172,47 +172,47 @@ Sunday                   94 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-TypeScript               7 hrs 10 mins       ████████░░░░░░░░░░░░░░░░░   30.69 % 
-Python                   5 hrs 35 mins       ██████░░░░░░░░░░░░░░░░░░░   23.90 % 
-Other                    2 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.31 % 
-Markdown                 2 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-Java                     2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.07 % 
+TypeScript               6 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   32.95 % 
+Python                   3 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   18.05 % 
+Other                    2 hrs 47 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
+Markdown                 2 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.78 % 
+Java                     2 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
 
 🔥 Editors: 
-VS Code                  17 hrs 25 mins      ███████████████████░░░░░░   74.50 % 
-Codex Vscode             5 hrs 57 mins       ██████░░░░░░░░░░░░░░░░░░░   25.50 % 
+VS Code                  15 hrs 14 mins      ██████████████████░░░░░░░   72.72 % 
+Codex Vscode             5 hrs 43 mins       ███████░░░░░░░░░░░░░░░░░░   27.28 % 
 
 🐱‍💻 Projects: 
-ibrahim-locacoes         6 hrs 50 mins       ███████░░░░░░░░░░░░░░░░░░   29.24 % 
-pin-integracao           6 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   27.28 % 
-plataforma-de-inteligenci3 hrs 19 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
-pin-portal-backend       2 hrs 59 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.82 % 
-pin-portal-frontend      1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 % 
+ibrahim-locacoes         6 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   31.33 % 
+pin-integracao           4 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   21.34 % 
+plataforma-de-inteligenci3 hrs 2 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
+pin-portal-backend       2 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.69 % 
+pin-portal-frontend      1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
 
 💻 Operating System: 
-Windows                  23 hrs 22 mins      █████████████████████████   100.00 % 
+Windows                  20 hrs 57 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 33 mins (49.4%)
+⏱ AI Coding Time: 11 hrs 11 mins (53.36%)
 
-✍️ 3,082 lines written by AI, 7,766 lines written by hand (28.41% AI-written)
+✍️ 3,035 lines written by AI, 5,524 lines written by hand (35.46% AI-written)
 
-🔤 13,487,863 Input Tokens, 1,481,840 Output Tokens
+🔤 13,339,815 Input Tokens, 1,471,194 Output Tokens
 
-💵 $124.35 Estimated AI Cost This Week
+💵 $123.02 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 108 AI Prompts
+🧠 13 AI Sessions, 101 AI Prompts
 
-GPT                      3,307 lines         █████████████████████████   100.00 % 
+GPT                      3,245 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 28.41% of written lines came from AI
-📚 Verbose Prompter — average 2,270 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 83.83% of changed lines were hand-edited
+⚖️ Balanced with AI — 35.46% of written lines came from AI
+📚 Verbose Prompter — average 2,374 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🔍 Hands-On Reviewer — 78.01% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -228,7 +228,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 23:08:59 UTC
+ Last Updated on 04/12/2026 02:23:43 UTC
 <!--END_SECTION:waka-->
 <hr />
 <div align="right">
