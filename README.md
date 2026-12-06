@@ -131,13 +131,13 @@ export default me;
 <br />
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-79%20hrs%208%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-80%20hrs%2013%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 103.4 kB Used in GitHub's Storage 
  > 
-> 🏆 583 Contributions in the Year 2026
+> 🏆 595 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -148,21 +148,21 @@ export default me;
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                64 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.82 % 
-🌆 Daytime                596 commits         ███████████░░░░░░░░░░░░░░   44.91 % 
-🌃 Evening                299 commits         ██████░░░░░░░░░░░░░░░░░░░   22.53 % 
-🌙 Night                  368 commits         ███████░░░░░░░░░░░░░░░░░░   27.73 % 
+🌞 Morning                64 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.79 % 
+🌆 Daytime                599 commits         ███████████░░░░░░░░░░░░░░   44.80 % 
+🌃 Evening                299 commits         ██████░░░░░░░░░░░░░░░░░░░   22.36 % 
+🌙 Night                  375 commits         ███████░░░░░░░░░░░░░░░░░░   28.05 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   93 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
-Tuesday                  99 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-Wednesday                523 commits         ██████████░░░░░░░░░░░░░░░   39.41 % 
-Thursday                 147 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.08 % 
-Friday                   255 commits         █████░░░░░░░░░░░░░░░░░░░░   19.22 % 
-Saturday                 116 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.74 % 
-Sunday                   94 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.08 % 
+Monday                   93 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.96 % 
+Tuesday                  99 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
+Wednesday                523 commits         ██████████░░░░░░░░░░░░░░░   39.12 % 
+Thursday                 147 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.99 % 
+Friday                   255 commits         █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
+Saturday                 119 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.90 % 
+Sunday                   101 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
 ```
 
 
@@ -172,47 +172,47 @@ Sunday                   94 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-TypeScript               5 hrs 50 mins       ███████████░░░░░░░░░░░░░░   44.27 % 
-Markdown                 3 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   25.36 % 
-SQL                      47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
-C#                       37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
-Python                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
+TypeScript               3 hrs 23 mins       ████████░░░░░░░░░░░░░░░░░   31.87 % 
+Markdown                 3 hrs 17 mins       ████████░░░░░░░░░░░░░░░░░   30.96 % 
+C#                       37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
+Python                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
+Other                    29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.70 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 51 mins       █████████████░░░░░░░░░░░░   51.92 % 
-Codex Vscode             6 hrs 20 mins       ████████████░░░░░░░░░░░░░   48.08 % 
+VS Code                  5 hrs 23 mins       █████████████░░░░░░░░░░░░   50.75 % 
+Codex Vscode             5 hrs 14 mins       ████████████░░░░░░░░░░░░░   49.25 % 
 
 🐱‍💻 Projects: 
-ibrahim-locacoes         6 hrs 15 mins       ████████████░░░░░░░░░░░░░   47.44 % 
-pin-postgres             2 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.85 % 
-InfoTech                 2 hrs 10 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.43 % 
-plataforma-de-inteligenci45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.70 % 
-pin-integracao           34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
+ibrahim-locacoes         2 hrs 24 mins       ██████░░░░░░░░░░░░░░░░░░░   22.72 % 
+pin-postgres             2 hrs 21 mins       ██████░░░░░░░░░░░░░░░░░░░   22.17 % 
+InfoTech                 2 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   21.62 % 
+personal-portfolio       1 hr 46 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.64 % 
+plataforma-de-inteligenci45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.08 % 
 
 💻 Operating System: 
-Windows                  13 hrs 12 mins      █████████████████████████   100.00 % 
+Windows                  10 hrs 37 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 55 mins (75.18%)
+⏱ AI Coding Time: 7 hrs 21 mins (69.27%)
 
-✍️ 3,191 lines written by AI, 1,992 lines written by hand (61.57% AI-written)
+✍️ 1,973 lines written by AI, 1,907 lines written by hand (50.85% AI-written)
 
-🔤 13,114,660 Input Tokens, 1,485,892 Output Tokens
+🔤 12,060,377 Input Tokens, 1,329,978 Output Tokens
 
-💵 $123.81 Estimated AI Cost This Week
+💵 $113.22 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 95 AI Prompts
+🧠 12 AI Sessions, 75 AI Prompts
 
-GPT                      3,388 lines         █████████████████████████   100.00 % 
+GPT                      2,488 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 61.57% of written lines came from AI
-📚 Verbose Prompter — average 1,664 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🔍 Hands-On Reviewer — 60.26% of changed lines were hand-edited
+⚖️ Balanced with AI — 50.85% of written lines came from AI
+📚 Verbose Prompter — average 1,987 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 67.11% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -228,7 +228,7 @@ HTML                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 09:36:40 UTC
+ Last Updated on 06/12/2026 09:16:32 UTC
 <!--END_SECTION:waka-->
 <hr />
 <div align="right">
