@@ -21,26 +21,27 @@ const me = {
   tech_stack: {
     languages: ['TypeScript', 'JavaScript', 'Java', 'Python', 'C', 'SQL'],
     frontend: {
-      frameworks: ['React', 'Next.js'],
+      frameworks: ['React', 'Angular', 'Next.js'],
       styling: ['TailwindCSS', 'Bootstrap'],
       uiLibraries: ['MaterialUI', 'shadcn/ui']
     },
     backend: {
-      runtime: ['Node.js'],
-      frameworks: ['Express'],
+      runtime: ['Node.js', 'JVM'],
+      frameworks: ['Express', 'Spring Boot'],
+      buildTools: ['Maven'],
       api: ['REST', 'Swagger/OpenAPI', 'JWT Authentication', 'Payment & Webhook Integrations'],
     },
     databases: {
       relational: ['PostgreSQL', 'MySQL'],
       non_relational: ['MongoDB'],
-      tools: ['Prisma', 'Mongoose', 'Redis'],
+      tools: ['Prisma', 'Mongoose', 'JPA / Hibernate', 'Liquibase', 'Redis'],
     },
     devops: {
       containers: ['Docker', 'Docker Compose'],
       ci_cd: ['GitHub Actions'],
-      cloud: ['Vercel', 'Railway', 'AWS'],
-      practices: ['Environment Variables', 'CI/CD', 'Linux Server Basics'],
-      environments: ['Linux (Ubuntu/Debian)', 'Windows Server/Desktop', 'Git/GitHub']
+      cloud: ['Vercel', 'Railway', 'AWS', 'Oracle'],
+      practices: ['Environment Variables', 'CI/CD', 'Linux Server Basics', 'Database Migrations'],
+      environments: ['Linux (Ubuntu/Debian)', 'Windows Server/Desktop', 'Git/GitHub/GitLab']
     },
     quality: {
       testing: ['Jest', 'React Testing Lib.', 'Cypress', 'Playwright', 'Selenium WebDriver', 'NUnit', 'Reqnroll (Gherkin/BDD)'],
@@ -76,10 +77,10 @@ const me = {
     'Technical Degree in IT — CEMI (2023)'
   ],
   experiences: [
-    'Junior Programmer @ SL_LTDA (2023)',
+    'Software Development Intern @ Serpro (Oct 2026 - Present)',
     'Test Automation (QA) Intern @ SL_LTDA (2026)',
-    'CEO & Founding Partner @ MythMirror',
-    'Co-founder & Head of Technology and Automation @ RenderUp'
+    'Co-founder & Head of Technology and Automation @ RenderUp',
+    'Junior Programmer @ SL_LTDA (2023)',
   ],
   achievements: [
     '1st Place — Empreendedor do Futuro @ SEBRAE (2022)',
@@ -87,7 +88,7 @@ const me = {
     '3rd Place — Regional Robotics Tournament (2022)'
   ],
   projects: [
-    'MythMirror — Founder & CEO',
+    'MythMirror — Co-founded a social-impact tech startup building accessible apps for education, mental health, finance, and culture (Orpheus, Midas, Athens, Asclepius)',
     'RenderUp — Co-founder, Head of Technology & Automation',
     'Project Millennium — Full-Stack Web Platform for the Yu-Gi-Oh! Community',
     'Millennium Bot — Interactive Discord Bot & Engagement Ecosystem',
