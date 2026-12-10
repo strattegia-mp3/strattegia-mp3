@@ -88,7 +88,7 @@ const me = {
     '3rd Place — Regional Robotics Tournament (2022)'
   ],
   projects: [
-    'MythMirror — Co-founded a social-impact tech startup building accessible apps for education, mental health, finance, and culture (Orpheus, Midas, Athens, Asclepius)',
+    'MythMirror —Co-founder & Product Lead for Social-Impact Apps',
     'RenderUp — Co-founder, Head of Technology & Automation',
     'Project Millennium — Full-Stack Web Platform for the Yu-Gi-Oh! Community',
     'Millennium Bot — Interactive Discord Bot & Engagement Ecosystem',
