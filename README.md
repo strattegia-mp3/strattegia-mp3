@@ -172,51 +172,51 @@ Sunday                   112 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Bash                     8 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   32.69 % 
-Other                    7 hrs 35 mins       ███████░░░░░░░░░░░░░░░░░░   29.56 % 
-TypeScript               3 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
-PowerShell               1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
-Python                   1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
+Bash                     7 hrs 32 mins       ███████████░░░░░░░░░░░░░░   42.33 % 
+Other                    3 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   18.74 % 
+TypeScript               2 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
+PowerShell               1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
+CSS                      38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 14 mins      ███████████░░░░░░░░░░░░░░   43.74 % 
-Opencode Cli             8 hrs 54 mins       █████████░░░░░░░░░░░░░░░░   34.69 % 
-Codex Vscode             4 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
-OpenCode                 33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+VS Code                  7 hrs 10 mins       ██████████░░░░░░░░░░░░░░░   40.29 % 
+Opencode Cli             6 hrs 46 mins       ██████████░░░░░░░░░░░░░░░   38.07 % 
+Codex Vscode             3 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   19.87 % 
+OpenCode                 18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 
 🐱‍💻 Projects: 
-plataforma-de-inteligenci14 hrs 56 mins      ███████████████░░░░░░░░░░   58.13 % 
-project-millennium       3 hrs 19 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
-pin-integracao           2 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
-millennium-landing       1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
-pin-portal-backend       51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
+plataforma-de-inteligenci10 hrs 40 mins      ███████████████░░░░░░░░░░   59.98 % 
+project-millennium       2 hrs 9 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+pin-integracao           1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+millennium-landing       1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+ygo-bot                  45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
 
 💻 Operating System: 
-Windows                  25 hrs 41 mins      █████████████████████████   100.00 % 
+Windows                  17 hrs 47 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 hrs 19 mins (86.9%)
+⏱ AI Coding Time: 14 hrs 57 mins (84.06%)
 
-✍️ 3,270 lines written by AI, 302 lines written by hand (91.55% AI-written)
+✍️ 2,848 lines written by AI, 302 lines written by hand (90.41% AI-written)
 
-🔤 29,497,259 Input Tokens, 2,093,092 Output Tokens
+🔤 21,858,731 Input Tokens, 1,605,903 Output Tokens
 
-💵 $1535.25 Estimated AI Cost This Week
+💵 $1262.31 Estimated AI Cost This Week
 
-🧠 45 AI Sessions, 183 AI Prompts
+🧠 35 AI Sessions, 142 AI Prompts
 
-GPT                      3,488 lines         █████████████████████████   100.00 % 
+GPT                      2,994 lines         █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Oss                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.55% of written lines came from AI
-📚 Verbose Prompter — average 1,626 characters per prompt
+🤖 AI-Driven — 90.41% of written lines came from AI
+📚 Verbose Prompter — average 1,846 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 13.6% of changed lines were hand-edited
+🚀 High AI Trust — 15.5% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -232,7 +232,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 07:56:14 UTC
+ Last Updated on 26/12/2026 07:39:27 UTC
 <!--END_SECTION:waka-->
 <hr />
 <div align="right">
