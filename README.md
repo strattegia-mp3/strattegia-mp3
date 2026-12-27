@@ -135,9 +135,9 @@ export default me;
 
 **🐱 My GitHub Data** 
 
-> 📦 101.9 kB Used in GitHub's Storage 
+> 📦 102.0 kB Used in GitHub's Storage 
  > 
-> 🏆 848 Contributions in the Year 2026
+> 🏆 858 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -148,21 +148,21 @@ export default me;
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.45 % 
-🌆 Daytime                247 commits         ███████░░░░░░░░░░░░░░░░░░   28.59 % 
-🌃 Evening                274 commits         ████████░░░░░░░░░░░░░░░░░   31.71 % 
-🌙 Night                  270 commits         ████████░░░░░░░░░░░░░░░░░   31.25 % 
+🌞 Morning                73 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.35 % 
+🌆 Daytime                253 commits         ███████░░░░░░░░░░░░░░░░░░   28.95 % 
+🌃 Evening                274 commits         ████████░░░░░░░░░░░░░░░░░   31.35 % 
+🌙 Night                  274 commits         ████████░░░░░░░░░░░░░░░░░   31.35 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   107 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
-Tuesday                  122 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-Wednesday                181 commits         █████░░░░░░░░░░░░░░░░░░░░   20.95 % 
-Thursday                 119 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
-Friday                   128 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
-Saturday                 95 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
-Sunday                   112 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
+Monday                   107 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
+Tuesday                  122 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
+Wednesday                181 commits         █████░░░░░░░░░░░░░░░░░░░░   20.71 % 
+Thursday                 119 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
+Friday                   128 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.65 % 
+Saturday                 101 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Sunday                   116 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.27 % 
 ```
 
 
@@ -172,51 +172,51 @@ Sunday                   112 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Bash                     7 hrs 32 mins       ███████████░░░░░░░░░░░░░░   42.33 % 
-Other                    3 hrs 20 mins       █████░░░░░░░░░░░░░░░░░░░░   18.74 % 
-TypeScript               2 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
-PowerShell               1 hr 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
-CSS                      38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+Bash                     7 hrs 21 mins       █████████████░░░░░░░░░░░░   50.90 % 
+PowerShell               1 hr 40 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Other                    1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
+TypeScript               1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
+CSS                      38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 10 mins       ██████████░░░░░░░░░░░░░░░   40.29 % 
-Opencode Cli             6 hrs 46 mins       ██████████░░░░░░░░░░░░░░░   38.07 % 
-Codex Vscode             3 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   19.87 % 
-OpenCode                 18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
+VS Code                  6 hrs 55 mins       ████████████░░░░░░░░░░░░░   47.89 % 
+Opencode Cli             5 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   36.09 % 
+Codex Vscode             1 hr 59 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
+OpenCode                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
 
 🐱‍💻 Projects: 
-plataforma-de-inteligenci10 hrs 40 mins      ███████████████░░░░░░░░░░   59.98 % 
-project-millennium       2 hrs 9 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
-pin-integracao           1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
-millennium-landing       1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-ygo-bot                  45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
+plataforma-de-inteligenci8 hrs 40 mins       ███████████████░░░░░░░░░░   60.01 % 
+pin-integracao           1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
+millennium-landing       1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   06.94 % 
+project-millennium       56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.57 % 
+kraken-platform          46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
 
 💻 Operating System: 
-Windows                  17 hrs 47 mins      █████████████████████████   100.00 % 
+Windows                  14 hrs 26 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 57 mins (84.06%)
+⏱ AI Coding Time: 11 hrs 18 mins (78.22%)
 
-✍️ 2,848 lines written by AI, 302 lines written by hand (90.41% AI-written)
+✍️ 2,518 lines written by AI, 313 lines written by hand (88.94% AI-written)
 
-🔤 21,858,731 Input Tokens, 1,605,903 Output Tokens
+🔤 19,000,195 Input Tokens, 1,312,882 Output Tokens
 
-💵 $1262.31 Estimated AI Cost This Week
+💵 $1090.53 Estimated AI Cost This Week
 
-🧠 35 AI Sessions, 142 AI Prompts
+🧠 30 AI Sessions, 113 AI Prompts
 
-GPT                      2,994 lines         █████████████████████████   100.00 % 
+GPT                      2,662 lines         █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Oss                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 90.41% of written lines came from AI
-📚 Verbose Prompter — average 1,846 characters per prompt
+🤖 AI-Driven — 88.94% of written lines came from AI
+📚 Verbose Prompter — average 2,155 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 15.5% of changed lines were hand-edited
+🚀 High AI Trust — 17.43% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -232,7 +232,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 07:39:27 UTC
+ Last Updated on 27/12/2026 07:37:47 UTC
 <!--END_SECTION:waka-->
 <hr />
 <div align="right">
