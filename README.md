@@ -172,51 +172,51 @@ Sunday                   116 commits         ███░░░░░░░░�
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Bash                     7 hrs 21 mins       █████████████░░░░░░░░░░░░   50.90 % 
-PowerShell               1 hr 40 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
-Other                    1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.09 % 
-TypeScript               1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-CSS                      38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.42 % 
+Bash                     7 hrs 1 min         ███████████████░░░░░░░░░░   59.85 % 
+PowerShell               1 hr 40 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.23 % 
+Other                    1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+Python                   35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.10 % 
+SCSS                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 55 mins       ████████████░░░░░░░░░░░░░   47.89 % 
-Opencode Cli             5 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   36.09 % 
-Codex Vscode             1 hr 59 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.84 % 
-OpenCode                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
+VS Code                  6 hrs 3 mins        █████████████░░░░░░░░░░░░   51.66 % 
+Opencode Cli             5 hrs 12 mins       ███████████░░░░░░░░░░░░░░   44.43 % 
+OpenCode                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
+Codex Vscode             8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 
 🐱‍💻 Projects: 
-plataforma-de-inteligenci8 hrs 40 mins       ███████████████░░░░░░░░░░   60.01 % 
-pin-integracao           1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
-millennium-landing       1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   06.94 % 
-project-millennium       56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.57 % 
-kraken-platform          46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+plataforma-de-inteligenci8 hrs 40 mins       ██████████████████░░░░░░░   73.87 % 
+pin-integracao           1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.16 % 
+kraken-platform          46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+pin-portal-frontend      20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
+pin-portal-backend       20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
 
 💻 Operating System: 
-Windows                  14 hrs 26 mins      █████████████████████████   100.00 % 
+Windows                  11 hrs 44 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 18 mins (78.22%)
+⏱ AI Coding Time: 8 hrs 38 mins (73.62%)
 
-✍️ 2,518 lines written by AI, 313 lines written by hand (88.94% AI-written)
+✍️ 0 lines written by AI, 311 lines written by hand (0.0% AI-written)
 
-🔤 19,000,195 Input Tokens, 1,312,882 Output Tokens
+🔤 18,155,680 Input Tokens, 1,157,000 Output Tokens
 
-💵 $1090.53 Estimated AI Cost This Week
+💵 $1081.99 Estimated AI Cost This Week
 
-🧠 30 AI Sessions, 113 AI Prompts
+🧠 24 AI Sessions, 74 AI Prompts
 
-GPT                      2,662 lines         █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Oss                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 88.94% of written lines came from AI
-📚 Verbose Prompter — average 2,155 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 17.43% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📚 Verbose Prompter — average 2,954 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -232,7 +232,7 @@ C#                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 07:37:47 UTC
+ Last Updated on 28/12/2026 08:38:54 UTC
 <!--END_SECTION:waka-->
 <hr />
 <div align="right">
